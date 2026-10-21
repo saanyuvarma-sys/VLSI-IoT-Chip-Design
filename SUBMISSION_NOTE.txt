@@ -1,0 +1,1 @@
+This submission contains the RTL, testbench, project report, and the two supplied functional waveform screenshots. No unverified synthesis or physical-design results are claimed.
