@@ -1,8 +1,8 @@
-# 📡 VLSI IoT Sensor Controller
+# 📡 VLSI IoT Sensor Controller 📡
 
-![Verilog](https://img.shields.io/badge/Verilog-1E293B?style=flat-square)
-![IoT](https://img.shields.io/badge/IoT-Sensor%20Controller-0F766E?style=flat-square)
-![VLSI](https://img.shields.io/badge/VLSI-RTL%20Design-0369A1?style=flat-square)
+![Verilog](https://img.shields.io/badge/Verilog-1E293B?style=for-the-badge)
+![IoT](https://img.shields.io/badge/IoT-Sensor%20Controller-0F766E?style=for-the-badge)
+![VLSI](https://img.shields.io/badge/VLSI-RTL%20Design-0369A1?style=for-the-badge)
 
 ## 📌 Project
 Real-Time RTL Implementation and Functional Verification of an IoT Sensor Controller using VLSI Design Flow.
@@ -33,6 +33,8 @@ Use a Verilog simulator such as EDA Playground:
 ## ⚠️ Important
 Only RTL and functional simulation are represented as completed project stages. No unverified synthesis, timing, power, physical-design, or fabrication results are included.
 
+---
+
 <p align="center">
-  <img src="https://media.giphy.com/media/1ivB9KosR5dcjFuJR6/giphy.gif" width="220" alt="VLSI-IoT-Chip-Design preview" />
+  <img src="https://media.giphy.com/media/1ivB9KosR5dcjFuJR6/giphy.gif" width="240" alt="VLSI-IoT-Chip-Design preview" />
 </p>
