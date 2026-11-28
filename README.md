@@ -1,9 +1,9 @@
 # 📡 VLSI IoT Sensor Controller
 
-## Project
+## 📌 Project
 Real-Time RTL Implementation and Functional Verification of an IoT Sensor Controller using VLSI Design Flow.
 
-## Contents
+## 📁 Contents
 - `RTL/iot_controller.v` — Verilog RTL design.
 - `Testbench/iot_controller_tb.v` — functional simulation testbench.
 - `Screenshots/` — waveform screenshots supplied for the project.
@@ -30,5 +30,5 @@ Use a Verilog simulator such as EDA Playground:
 Only RTL and functional simulation are represented as completed project stages. No unverified synthesis, timing, power, physical-design, or fabrication results are included.
 
 <p align="center">
-  <img src="https://media.giphy.com/media/1ivB9KosR5dcjFuJR6/giphy.gif" width="260" alt="VLSI-IoT-Chip-Design preview" />
+  <img src="https://media.giphy.com/media/1ivB9KosR5dcjFuJR6/giphy.gif" width="220" alt="VLSI-IoT-Chip-Design preview" />
 </p>
