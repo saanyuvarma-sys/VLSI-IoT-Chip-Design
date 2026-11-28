@@ -28,13 +28,3 @@ Use a Verilog simulator such as EDA Playground:
 
 ## Important
 Only RTL and functional simulation are represented as completed project stages. No unverified synthesis, timing, power, physical-design, or fabrication results are included.
-
----
-
-### 🌸 Project Vibe ✨
-
-> 🌷 *IoT sensor controller RTL + crisp waveforms!* ✨📡
-
-<p align="center">
-  <img src="https://media.giphy.com/media/elgqWGGH1DQ5ZgWaY7/giphy.gif" width="260" alt="VLSI-IoT-Chip-Design cute meme" />
-</p>
