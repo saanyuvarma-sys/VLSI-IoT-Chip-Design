@@ -1,5 +1,9 @@
 # 📡 VLSI IoT Sensor Controller
 
+![Verilog](https://img.shields.io/badge/Verilog-1E293B?style=flat-square)
+![IoT](https://img.shields.io/badge/IoT-Sensor%20Controller-0F766E?style=flat-square)
+![VLSI](https://img.shields.io/badge/VLSI-RTL%20Design-0369A1?style=flat-square)
+
 ## 📌 Project
 Real-Time RTL Implementation and Functional Verification of an IoT Sensor Controller using VLSI Design Flow.
 
@@ -12,13 +16,13 @@ Real-Time RTL Implementation and Functional Verification of an IoT Sensor Contro
 - `Synthesis/` — reserved for synthesis outputs. No synthesis result is claimed in this submission.
 - `Diagrams/` — reserved for project diagrams.
 
-## Verified functional cases shown in the supplied waveform
+## 🧪 Verified Functional Cases
 Threshold = 100
 - Sensor = 50  -> alert = 0
 - Sensor = 150 -> alert = 1
 - Sensor = 80  -> alert = 0
 
-## How to simulate
+## ▶️ How to Simulate
 Use a Verilog simulator such as EDA Playground:
 1. Select SystemVerilog/Verilog as appropriate.
 2. Add `RTL/iot_controller.v` as the design.
@@ -26,7 +30,7 @@ Use a Verilog simulator such as EDA Playground:
 4. Run the simulation.
 5. Open EPWave and inspect the waveform.
 
-## Important
+## ⚠️ Important
 Only RTL and functional simulation are represented as completed project stages. No unverified synthesis, timing, power, physical-design, or fabrication results are included.
 
 <p align="center">
