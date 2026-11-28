@@ -1,5 +1,8 @@
 # 📡 VLSI IoT Sensor Controller 📡
 
+![Last Commit](https://img.shields.io/github/last-commit/saanyuvarma-sys/=for-the-badge&color=0369A1)
+![Repo Size](https://img.shields.io/github/repo-size/saanyuvarma-sys/=for-the-badge&color=1E293B)
+
 ![Verilog](https://img.shields.io/badge/Verilog-1E293B?style=for-the-badge)
 ![IoT](https://img.shields.io/badge/IoT-Sensor%20Controller-0F766E?style=for-the-badge)
 ![VLSI](https://img.shields.io/badge/VLSI-RTL%20Design-0369A1?style=for-the-badge)
