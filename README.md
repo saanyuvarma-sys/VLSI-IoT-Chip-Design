@@ -36,5 +36,5 @@ Only RTL and functional simulation are represented as completed project stages. 
 > 🌷 *IoT sensor controller RTL + crisp waveforms!* ✨📡
 
 <p align="center">
-  <img src="https://media.giphy.com/media/JIX9t2j0ZTN9S/giphy.gif" width="260" alt="VLSI-IoT-Chip-Design cute meme" />
+  <img src="https://api.memegen.link/images/doge/such_IoT_chip/much_Verilog_RTL_wow.png" width="260" alt="VLSI-IoT-Chip-Design cute meme" />
 </p>
