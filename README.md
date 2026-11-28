@@ -31,10 +31,10 @@ Only RTL and functional simulation are represented as completed project stages. 
 
 ---
 
-### 😄 Project Vibe
+### 🌸 Project Vibe ✨
 
-> 📡 *IoT sensor controller RTL + waveforms looking crisp!* 🔥
+> 🌷 *IoT sensor controller RTL + crisp waveforms!* ✨📡
 
 <p align="center">
-  <img src="https://api.memegen.link/images/buzz/IoT_sensors_and_Verilog_RTL/Simulated_to_perfection.png" width="320" alt="Project meme" />
+  <img src="https://api.memegen.link/images/buzz/IoT_sensors_plus_Verilog_RTL/Simulated_to_perfection.png" width="380" alt="VLSI-IoT-Chip-Design cute meme" />
 </p>
